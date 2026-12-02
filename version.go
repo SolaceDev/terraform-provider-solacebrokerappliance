@@ -16,4 +16,4 @@
 
 package main
 
-const version = "1.3.0-b10.26.0.9341"
+const version = "1.3.0-b10.26.0.9342"
